@@ -1,89 +1,89 @@
 {
-  "fetched_at": 1796631797847,
+  "fetched_at": 1796727539522,
   "banks": [
     {
       "bank": "Amana Bank",
       "currency": "USD",
-      "tt_buying": 330.65,
-      "tt_selling": 335.65,
-      "as_of": 1796617834000
+      "tt_buying": 330.55,
+      "tt_selling": 335.55,
+      "as_of": 1796725836000
     },
     {
       "bank": "Bank of Ceylon",
       "currency": "USD",
       "tt_buying": 328.5,
       "tt_selling": 337.5,
-      "as_of": 1796617881000
+      "as_of": 1796725883000
     },
     {
       "bank": "Commercial Bank",
       "currency": "USD",
       "tt_buying": 329.0,
       "tt_selling": 337.0,
-      "as_of": 1796617883000
+      "as_of": 1796725885000
     },
     {
       "bank": "DFCC Bank",
       "currency": "USD",
       "tt_buying": 328.25,
       "tt_selling": 337.75,
-      "as_of": 1796617900000
+      "as_of": 1796725902000
     },
     {
       "bank": "Hatton National Bank",
       "currency": "USD",
       "tt_buying": 329.15,
       "tt_selling": 336.4,
-      "as_of": 1796617932000
+      "as_of": 1796725934000
     },
     {
       "bank": "National Development Bank",
       "currency": "USD",
-      "tt_buying": 328.35,
-      "tt_selling": 337.35,
-      "as_of": 1796617952000
+      "tt_buying": 328.5,
+      "tt_selling": 337.5,
+      "as_of": 1796725954000
     },
     {
       "bank": "National Savings Bank",
       "currency": "USD",
-      "tt_buying": 328.9,
-      "tt_selling": 325.4,
-      "as_of": 1796617953000
+      "tt_buying": 329.0,
+      "tt_selling": 325.5,
+      "as_of": 1796725955000
     },
     {
       "bank": "Nations Trust Bank",
       "currency": "USD",
       "tt_buying": 327.64,
       "tt_selling": 338.36,
-      "as_of": 1796617957000
+      "as_of": 1796725959000
     },
     {
       "bank": "People's Bank",
       "currency": "USD",
       "tt_buying": 329.1309,
       "tt_selling": 336.8195,
-      "as_of": 1796617981000
+      "as_of": 1796725983000
     },
     {
       "bank": "Sampath Bank",
       "currency": "USD",
       "tt_buying": 329.0,
       "tt_selling": 337.0,
-      "as_of": 1796618005000
+      "as_of": 1796726007000
     },
     {
       "bank": "Seylan Bank",
       "currency": "USD",
       "tt_buying": 329.4,
       "tt_selling": 336.4,
-      "as_of": 1796618022000
+      "as_of": 1796726024000
     },
     {
       "bank": "Union Bank",
       "currency": "USD",
       "tt_buying": 329.0,
       "tt_selling": 337.0,
-      "as_of": 1796618039000
+      "as_of": 1796726041000
     }
   ]
 }
