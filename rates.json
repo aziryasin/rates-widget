@@ -1,26 +1,26 @@
 {
-  "fetched_at": 1797487153422,
+  "fetched_at": 1797571801869,
   "banks": [
     {
       "bank": "Amana Bank",
       "currency": "USD",
-      "tt_buying": 331.1,
-      "tt_selling": 336.1,
-      "as_of": 1797481834000
+      "tt_buying": 330.8,
+      "tt_selling": 335.8,
+      "as_of": 1797568238000
     },
     {
       "bank": "Bank of Ceylon",
       "currency": "USD",
-      "tt_buying": 328.9,
-      "tt_selling": 337.9,
-      "as_of": 1797481881000
+      "tt_buying": 328.75,
+      "tt_selling": 337.75,
+      "as_of": 1797568285000
     },
     {
       "bank": "Commercial Bank",
       "currency": "USD",
       "tt_buying": 329.0,
       "tt_selling": 337.0,
-      "as_of": 1797481883000
+      "as_of": 1797568287000
     },
     {
       "bank": "DFCC Bank",
@@ -34,28 +34,28 @@
       "currency": "USD",
       "tt_buying": 329.4,
       "tt_selling": 336.65,
-      "as_of": 1797481910000
+      "as_of": 1797568314000
     },
     {
       "bank": "National Development Bank",
       "currency": "USD",
-      "tt_buying": 328.7,
-      "tt_selling": 337.7,
-      "as_of": 1797481930000
+      "tt_buying": 328.75,
+      "tt_selling": 337.75,
+      "as_of": 1797568334000
     },
     {
       "bank": "National Savings Bank",
       "currency": "USD",
-      "tt_buying": 329.25,
-      "tt_selling": 325.75,
-      "as_of": 1797481931000
+      "tt_buying": 329.5,
+      "tt_selling": 326.0,
+      "as_of": 1797568335000
     },
     {
       "bank": "Nations Trust Bank",
       "currency": "USD",
-      "tt_buying": 328.13,
-      "tt_selling": 338.87,
-      "as_of": 1797481935000
+      "tt_buying": 327.88,
+      "tt_selling": 338.62,
+      "as_of": 1797568339000
     },
     {
       "bank": "People's Bank",
@@ -72,18 +72,11 @@
       "as_of": 1797417179000
     },
     {
-      "bank": "Seylan Bank",
-      "currency": "USD",
-      "tt_buying": 329.4,
-      "tt_selling": 336.4,
-      "as_of": 1797050022000
-    },
-    {
       "bank": "Union Bank",
       "currency": "USD",
       "tt_buying": 329.5,
       "tt_selling": 337.5,
-      "as_of": 1797481959000
+      "as_of": 1797568363000
     }
   ]
 }
